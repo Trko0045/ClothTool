@@ -8,7 +8,7 @@ A free GTA V clothing pack tool for FiveM. Find problems in your packs, fix them
 
 ## Get started
 
-Download `ClothTool.html` from [Releases](../../releases/latest) and open it in Chrome or Edge.
+Download `ClothTool.html` from [Releases](../../releases/latest) and open it, its made to be portable. <3 Credit EESFivePD. tool was done for inhouse projects and pack managment. 
 
 
 Preview
