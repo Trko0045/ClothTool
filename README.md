@@ -55,6 +55,22 @@ Use it on one drawable, from Findings, or for every drawable at once on the Opti
 
 **Shortcuts:** `Ctrl+Z` undo, `Ctrl+S` save, `Delete` removes, `Ctrl`/`Shift` + click selects several.
 
+
+
+Preview
+<img width="960" height="577" alt="clothtool-demo" src="https://github.com/user-attachments/assets/8f10e577-5747-466c-9827-07c56d8bd44a" />
+
+
+
+
+
+
+
+
+
+
+
+
 ## For developers
 
 ```
