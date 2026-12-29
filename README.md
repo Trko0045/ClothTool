@@ -55,6 +55,13 @@ Use it on one drawable, from Findings, or for every drawable at once on the Opti
 
 **Shortcuts:** `Ctrl+Z` undo, `Ctrl+S` save, `Delete` removes, `Ctrl`/`Shift` + click selects several.
 
+## Bugs and ideas
+
+- [Report a bug](../../issues/new?template=bug_report.yml)
+- [Request a feature](../../issues/new?template=feature_request.yml)
+
+Issues are public. Do not post server details or files you are not allowed to share.
+
 ## Licence
 
 Free to use, not open source. © 2026 cmdrGreen. All rights reserved. See [LICENSE](LICENSE).
