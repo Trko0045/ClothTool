@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="How to use ClothTool, a free GTA V clothing pack tool for FiveM, and how to get your own ped models.">
+<title>ClothTool guide</title>
+<style>
+  :root { color-scheme: dark; --bg: #0d1016; --card: #151a23; --soft: #1e2531; --line: #293243; --text: #e6eaf0; --muted: #98a3b3; --accent: #2fd4bd; }
+  html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { font: 16px/1.6 "Segoe UI", system-ui, sans-serif; background: var(--bg); color: var(--text); margin: 0; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 18px; }
+  header { text-align: center; padding-top: 48px; }
+  h1 { font-size: 2.6rem; margin: 0; }
+  header p { color: var(--muted); max-width: 560px; margin: 8px auto 22px; }
+  .button { display: inline-block; background: var(--accent); color: #06231f; font-weight: 600; text-decoration: none; border-radius: 10px; padding: 11px 22px; }
+  nav { position: sticky; top: 0; z-index: 1; background: #0d1016ee; border-bottom: 1px solid var(--line); margin-top: 28px; }
+  nav .wrap { display: flex; gap: 4px; overflow-x: auto; white-space: nowrap; padding-block: 9px; }
+  nav a { color: var(--muted); text-decoration: none; padding: 6px 12px; border-radius: 8px; }
+  nav a:hover, nav a:focus-visible { background: var(--soft); color: var(--text); }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 6px 26px 18px; margin: 20px 0; }
+  h2 { font-size: 1.35rem; margin: 18px 0 10px; }
+  h3 { font-size: 1.05rem; margin: 24px 0 6px; color: var(--accent); }
+  a { color: var(--accent); }
+  li { margin-bottom: 6px; }
+  code { font-family: Consolas, ui-monospace, monospace; font-size: 0.9em; background: var(--soft); padding: 1px 5px; border-radius: 5px; overflow-wrap: anywhere; }
+  .path { display: block; padding: 10px 14px; margin: 8px 0; }
+  .scroll { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; margin: 8px 0 14px; font-size: 0.93rem; }
+  th, td { border-bottom: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; }
+  .note { border-left: 3px solid #e0a100; background: #261f10; border-radius: 0 8px 8px 0; padding: 10px 14px; }
+  figure { margin: 18px 0; text-align: center; }
+  img { max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 10px; }
+  img.pad { padding: 14px; background: #151a23; box-sizing: border-box; }
+  figcaption { color: var(--muted); font-size: 0.85rem; }
+  .pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; align-items: end; }
+  footer { color: var(--muted); font-size: 0.85rem; text-align: center; padding-bottom: 40px; }
+</style>
+</head>
+<body>
+<header class="wrap">
+  <h1>ClothTool</h1>
+  <p>A free GTA V clothing pack tool for FiveM. It works offline and your files are never uploaded. Guide for version 1.4.9.</p>
+  <a class="button" href="https://github.com/Trko0045/ClothTool/releases/latest">Download</a>
+  <figure><img src="media/clothtool-models.gif" alt="Uniforms, vests and jackets in the 3D preview" loading="lazy"></figure>
+</header>
+<nav aria-label="Contents"><div class="wrap"><a href="#install">Install</a><a href="#pack">Make a pack</a><a href="#ped">Ped models</a><a href="#preview">Preview and resize</a><a href="#hair">Hair</a><a href="#help">Problems</a></div></nav>
+<main class="wrap">
+<section>
+<h2>See it in action</h2>
+<figure><img src="media/clothtool-demo.gif" alt="Demo of the 3D preview, findings, optimizer and export" loading="lazy"><figcaption>Preview, checks, optimizer and export</figcaption></figure>
+</section>
+<section>
+<h2 id="install">1. Install</h2>
+<p>Download from the <a href="https://github.com/Trko0045/ClothTool/releases/latest">latest release</a> on GitHub:</p>
+<ul>
+  <li><b>ClothTool-Setup-&lt;version&gt;.exe</b>: installs, and offers updates.</li>
+  <li><b>ClothTool-&lt;version&gt;-portable.exe</b>: runs without installing.</li>
+</ul>
+<p>The app is not code signed. If Windows warns you and you downloaded it from the Releases page, choose <b>More info</b>, then <b>Run anyway</b>.</p>
+</section>
+<section>
+<h2 id="pack">2. Make a pack</h2>
+<ol>
+  <li>Drop a folder with <code>.ydd</code> models and <code>.ytd</code> textures into the window.</li>
+  <li>Check the list. The number on the left is the in-pack drawable number.</li>
+  <li>Open <b>Findings</b> and use <b>Fix all safe</b>.</li>
+  <li>Click <b>Build .zip</b>, unzip it into your server's <code>resources</code> folder and add <code>ensure yourname</code> to <code>server.cfg</code>.</li>
+</ol>
+<figure><img src="https://github.com/user-attachments/assets/81659aa4-b5d9-4731-b4f8-0d0081ac874e" alt="ClothTool main window" loading="lazy" onerror="this.parentElement.remove()"><figcaption>The main window</figcaption></figure>
+<figure><img src="https://github.com/user-attachments/assets/9ff457c4-e696-406c-8eca-f0906db5eb2d" alt="ClothTool window" loading="lazy" onerror="this.parentElement.remove()"><figcaption>Working on a pack</figcaption></figure>
+<figure><img src="https://github.com/user-attachments/assets/2cc2fb69-c394-4bc4-b085-31287281c2bf" alt="Build LODs button" loading="lazy" onerror="this.parentElement.remove()"><figcaption>Build LODs adds medium and low detail levels</figcaption></figure>
+</section>
+<section>
+<h2 id="ped">3. Get your own ped models</h2>
+<p>The preview can show clothing on a male or female ped. The ped is not included with ClothTool, because it is Rockstar's game content. You take it from your own copy of the game, once.</p>
+<p>You need <b>GTA V Legacy</b> (Enhanced files do not work) and <b>OpenIV</b> or <b>CodeWalker</b> to read the game archives. Only extract files: do not change anything in your game folder.</p>
+
+<h3>With OpenIV</h3>
+<ol>
+  <li>Open OpenIV, choose GTA V (Windows) and select your game folder.</li>
+  <li>Go to this folder:
+    <code class="path">x64v.rpf\models\cdimages\streamedpeds_mp.rpf</code></li>
+  <li>Make a folder on your desktop called <code>ped</code>.</li>
+  <li>Extract the folders <code>mp_m_freemode_01</code> and <code>mp_f_freemode_01</code> into it, keeping their names. If you only want the files ClothTool uses, take the ones in the table below and put them in folders with those same names.</li>
+</ol>
+
+<h3>With CodeWalker</h3>
+<p>Open <b>RPF Explorer</b>, go to the same folder, select the files and extract them <b>as raw files</b> (not as XML).</p>
+
+<h3>Files ClothTool uses</h3>
+<div class="scroll"><table>
+  <tr><th>Part</th><th>Male (mp_m_freemode_01)</th><th>Female (mp_f_freemode_01)</th></tr>
+  <tr><td>Head</td><td>head_000_r.ydd<br>head_diff_000_a_whi.ytd</td><td>head_021_r.ydd<br>head_diff_021_a_whi.ytd</td></tr>
+  <tr><td>Torso</td><td>uppr_015_r.ydd<br>uppr_diff_015_a_whi.ytd</td><td>uppr_015_r.ydd<br>uppr_diff_015_a_whi.ytd</td></tr>
+  <tr><td>Top</td><td>none</td><td>jbib_005_u.ydd<br>jbib_diff_005_a_uni.ytd</td></tr>
+  <tr><td>Legs</td><td>lowr_014_r.ydd<br>lowr_diff_014_a_whi.ytd</td><td>lowr_015_r.ydd<br>lowr_diff_015_a_whi.ytd</td></tr>
+  <tr><td>Feet</td><td>feet_005_r.ydd<br>feet_diff_005_a_whi.ytd</td><td>feet_005_r.ydd<br>feet_diff_005_a_whi.ytd</td></tr>
+</table></div>
+
+<h3>Add them to ClothTool (once)</h3>
+<ol>
+  <li>Drag your <code>ped</code> folder into the ClothTool window and choose <b>Use as ped</b>. You can also click <b>On ped</b>, or use <b>Settings &gt; Choose ped folder</b>.</li>
+  <li>ClothTool picks the files it needs and remembers them, also after a restart. You do not have to do it again.</li>
+  <li>The ped is then used in the preview, the texture editor, weight painting and tattoo placement.</li>
+  <li><b>Model only</b> shows a piece by itself. <b>Change ped files</b> picks new files. <b>Settings &gt; Remove ped</b> deletes the saved copy.</li>
+</ol>
+<div class="pair"><figure><img class="pad" src="media/ped-drop.png" alt="Question asking whether to use the dropped files as the preview ped" loading="lazy"><figcaption>Drop the folder, then choose Use as ped</figcaption></figure><figure><img src="media/ped-settings.png" alt="Preview ped section in Settings" loading="lazy"><figcaption>Or set it up in Settings</figcaption></figure></div>
+<p class="note">Game files belong to Rockstar. Keep them for your own use and do not share or upload them.</p>
+</section>
+<section>
+<h2 id="preview">4. Preview and resize</h2>
+<ul>
+  <li>The ped is male or female to match the selected piece. <b>Keep on ped</b> builds up an outfit.</li>
+  <li>Hats, glasses and earrings sit on the head. Watches and bracelets are shown on their own.</li>
+  <li><b>Resize</b> changes size, width, depth, height and position. Press <b>Apply</b> to keep it, <b>Ctrl+Z</b> to undo.</li>
+  <li>Resize changes the model itself and does not reshape it to the body. Test large changes in game. It is off for pieces with cloth physics.</li>
+</ul>
+</section>
+<section>
+<h2 id="hair">5. Hair under masks and hats</h2>
+<ul>
+  <li><b>Hides hair</b> (on a mask) switches the listed base game hairstyles, 1 to 36 by default, to their flatter version. It does not change new hair from your own pack.</li>
+  <li><b>Shrink hair under hat</b> (on a hat) takes 0 to 1: 0 keeps the hair, 1 hides it.</li>
+  <li>The preview does not show either one. Check them in game.</li>
+</ul>
+</section>
+<section>
+<h2 id="help">6. If something is wrong</h2>
+<div class="scroll"><table>
+  <tr><th>Problem</th><th>Try this</th></tr>
+  <tr><td>"No ped files found"</td><td>Drop or choose the folder that holds <code>mp_m_freemode_01</code> or <code>mp_f_freemode_01</code>, with the folder names unchanged.</td></tr>
+  <tr><td>Ped is missing a part or a texture</td><td>Compare your files with the table above, then use <b>Change ped files</b>.</td></tr>
+  <tr><td>"Unrecognised name" on hair ending in <code>_u_2</code></td><td>These extra hair variants are not imported.</td></tr>
+  <tr><td>Build is stopped</td><td>Open <b>Findings</b> and fix the errors, for example a model with no texture.</td></tr>
+  <tr><td>Anything else</td><td>Settings (&#9881;) has a <b>Report a bug</b> button, or <a href="https://github.com/Trko0045/ClothTool/issues/new/choose">open an issue on GitHub</a>. Do not attach files you are not allowed to share.</td></tr>
+</table></div>
+</section>
+</main>
+<footer class="wrap"><p>Free to use, not open source. &copy; 2026 cmdrGreen. Not affiliated with Rockstar Games, Cfx.re or Durty.</p></footer>
+</body>
+</html>
