@@ -1,0 +1,57 @@
+# Changelog
+
+## 1.4.8
+- Settings: larger text, autosave on or off, ask before deleting.
+
+## 1.4.7
+- Settings for new projects: default resource name, resource version and largest texture size.
+
+## 1.4.6
+- The window remembers its size and position (can be turned off in Settings).
+- "Check for updates" button in Settings.
+
+## 1.4.5
+- Settings tab: language (Danish and English), dark or light theme, bug report and feature request links.
+- Check that a download is genuine by comparing its SHA-256 with the files published on GitHub.
+- Status log of errors and warnings, saved on your computer.
+- Developer tab with a detailed log, unlocked by clicking the version number seven times.
+
+## 1.4.4
+- Find source files: pick your pack folder and items with an unknown folder are linked to their files by content. Nothing is added or renamed.
+- The Windows app remembers file locations on your computer, so Show in folder works again after reopening a project. Project files still hold no full paths.
+
+## 1.4.3
+- Show in folder and Copy path for the selected model and texture are now at the top of the side panel.
+
+## 1.4.2
+- Search looks through all genders and types, and finds items by texture or model file name, pack name or folder.
+- The side panel shows where the model and selected texture were imported from, with Show in folder in the Windows app, and the file name the item gets after Build.
+- Rename an item in the list with a double-click or F2. This is the name shown in the tool; game file names do not change.
+- The list shows which pack each item came from.
+
+## 1.4.1
+- Fixed: Reduce polygons on several drawables no longer stops when one model fails; the others are still reduced.
+- Code clean-up: the screen code is split into one file per feature, and vertex editing moved into the mesh module.
+
+## 1.4.0
+- Build LODs: adds medium and low detail levels to models that have none. The high detail model is left as it was.
+- Code formatted with Prettier and checked with ESLint; automated tests added. A release now stops if a check fails.
+
+## 1.3.0
+- Reduce polygons on a drawable's high LOD.
+- Load your own body models into the 3D preview.
+- Number list (.csv) showing where imported items moved, for merging packs.
+- Fixed: pack names beginning with "p" lost that letter on import, so their flags and heel settings were not restored.
+
+## 1.2.1
+- Fixed: models and textures that OpenIV and CodeWalker open, but were reported as corrupt or encrypted.
+
+## 1.2.0
+- Windows app (installer and portable). The installed app updates itself from GitHub Releases; the portable one shows a notice.
+- Build, web and release scripts in `tools/`.
+
+## 1.1.0
+- OBJ import, weight painting, live link, tattoo placement, singleplayer build, addon peds, hair hiding.
+
+## 1.0.0
+- First version.

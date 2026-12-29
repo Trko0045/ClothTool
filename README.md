@@ -54,6 +54,12 @@ With **Later**, the installed app updates when you close it.
 
 Use it on one drawable, from Findings, or for every drawable at once on the Optimize tab. The high detail model is left as it was. Items with cloth physics, existing LODs or mostly seams are skipped.
 
+## Settings, logs and safety
+- **⚙ Settings:** Danish or English, dark or light theme, text size, window memory, autosave, ask before deleting, defaults for new projects, update check, bug report and feature request buttons.
+- **Is this copy genuine?** Compares a ClothTool `.exe` with the fingerprint GitHub has for the published release. A tampered app could fake its own answer, so only download from [Releases](https://github.com/Trko0045/ClothTool/releases).
+- **Logs** stay on your PC. Errors and warnings are saved in `%APPDATA%\ClothTool\logs` (installed) or in `ClothTool-logs` next to the portable `.exe`.
+- **Developer tab:** click the version number seven times for a detailed log. Turn it off from the same tab.
+
 ## Good to know
 
 - **GTA V Legacy files only.** Enhanced (gen9) and escrow-encrypted files cannot be read or written.
