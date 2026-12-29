@@ -55,6 +55,10 @@ Use it on one drawable, from Findings, or for every drawable at once on the Opti
 
 **Shortcuts:** `Ctrl+Z` undo, `Ctrl+S` save, `Delete` removes, `Ctrl`/`Shift` + click selects several.
 
+## Licence
+
+Free to use, not open source. © 2026 cmdrGreen. All rights reserved. See [LICENSE](LICENSE).
+
 ## Credits
 
 File formats follow the open-source [CodeWalker](https://github.com/dexyfex/CodeWalker) project by dexyfex.
