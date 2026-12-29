@@ -82,7 +82,7 @@ Use it on one drawable, from Findings, or for every drawable at once on the Opti
 - **Resize** changes the model itself. Check the fit in game: large changes can clip when the ped moves.
 - **Cloth physics** can be added from a `.yld` file or removed, but not edited.
 - **Live link:** for Blender, export the OBJ over the same file (the ClothTool Blender add-on, `clothtool_live.py`, does this on every save). For Photoshop, save a PSD (8-bit RGB, maximise compatibility). Then use **Live link file** on the drawable.
-- **Large packs** are split automatically at 128 drawables per type.
+- **Large packs** are split automatically at 128 drawables per type, or 255 for clothing on newer FiveM (**Export > Pack size**; props stay at 128).
 - **Autosave** keeps your last session on this PC. Use **Save** for a real backup.
 
 **Shortcuts:** `Ctrl+Z` undo, `Ctrl+S` save, `Delete` removes, `Ctrl`/`Shift` + click selects several.
