@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.9
+- **Model only / On ped** switch: see clothing on its own or on a male or female ped, built from your own exported game files. It is picked up once and remembered on your computer.
+- **Resize**: overall size, width, depth, height and position, with a live preview. Applies to every detail level and the first-person model; Ctrl+Z undoes it. Not for pieces with cloth physics.
+- Fixed: the 3D preview did not refresh after Undo changed a model.
+- Help page, README and roadmap updated to match.
+
 ## 1.4.8
 - Settings: larger text, autosave on or off, ask before deleting.
 

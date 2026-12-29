@@ -37,7 +37,8 @@ With **Later**, the installed app updates when you close it.
 ## Features
 
 - **Checks and one-click fixes** for common pack problems
-- **3D preview**, with your own body models if you want them
+- **3D preview** of the piece alone or on a male or female ped, built from your own game files
+- **Resize** a model: size, width, depth, height and position, with a live preview
 - **Texture tools:** resize, recompress and edit textures
 - **Build LODs** to add medium and low detail levels to models that have none
 - **Reduce polygons** on the high detail model
@@ -64,7 +65,8 @@ Use it on one drawable, from Findings, or for every drawable at once on the Opti
 
 - **GTA V Legacy files only.** Enhanced (gen9) and escrow-encrypted files cannot be read or written.
 - **Test before you go live.** Try new builds on a test server and keep a backup of your original pack.
-- **The game body is not included.** Use **Load body** with body parts you exported from your own game. **Keep on ped** keeps a piece visible while you work on others.
+- **The game body is not included.** Press **On ped** and pick the folder holding your exported `mp_m_freemode_01` and `mp_f_freemode_01` files (once). **Load body** adds other body parts, and **Keep on ped** keeps a piece visible while you work on others.
+- **Resize** changes the model itself. Check the fit in game: large changes can clip when the ped moves.
 - **Cloth physics** can be added from a `.yld` file or removed, but not edited.
 - **Live link:** for Blender, export the OBJ over the same file (the ClothTool Blender add-on, `clothtool_live.py`, does this on every save). For Photoshop, save a PSD (8-bit RGB, maximise compatibility). Then use **Live link file** on the drawable.
 - **Large packs** are split automatically at 128 drawables per type.
