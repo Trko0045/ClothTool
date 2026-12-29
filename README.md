@@ -2,14 +2,22 @@
 
 A free GTA V clothing pack tool for FiveM. Find problems in your packs, fix them and build a ready-to-use resource.
 
-**Portable Windows app. No install, no account, no limits. Works offline and nothing is uploaded.**
+**Windows app, with an installer or as a portable exe. No account, no limits. Works offline and your files are never uploaded.**
 
 ![Uniforms, vests and jackets shown in ClothTool's 3D preview](media/clothtool-models.gif)
 
 ## Get started
 
-Download `ClothTool-<version>-portable.exe` from [Releases](../../releases/latest) and run it.
 Credit EESFivePD for the tool - Enjoy - Tool was made to manage asset packs and optimize packs for EESFivePD
+
+Pick one from [Releases](../../releases/latest):
+
+| Download | Best for | Updates |
+|---|---|---|
+| `ClothTool-Setup-<version>.exe` (installer) | Everyday use | Downloads the new version itself, then you pick **Restart now** or **Later** |
+| `ClothTool-<version>-portable.exe` | Running without installing | Tells you and can open the download page |
+
+With **Later**, the installed app updates when you close it.
 
 > The app is not code signed, so Windows may say it protected your PC. If you downloaded it from the Releases page here, choose **More info**, then **Run anyway**.
 
@@ -17,8 +25,6 @@ Credit EESFivePD for the tool - Enjoy - Tool was made to manage asset packs and 
 2. **Check the list.** The number on the left is the in-pack drawable number. Drag rows to reorder.
 3. **Open Findings** and use **Fix all safe**.
 4. **Build .zip**, unzip it into your server's `resources` folder and add `ensure yourname` to `server.cfg`.
-
-When a new version is out, the app tells you and can open the download page.
 
 <img width="1410" height="879" alt="ClothTool screenshot" src="https://github.com/user-attachments/assets/81659aa4-b5d9-4731-b4f8-0d0081ac874e" />
 
