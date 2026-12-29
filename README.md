@@ -8,7 +8,7 @@ A free GTA V clothing pack tool for FiveM. Find problems in your packs, fix them
 
 ## Get started
 
-Download `ClothTool.html` from [Releases](../../releases/latest) and open it in Chrome or Edge.
+Download `ClothTool.html` from [Releases](../../releases/latest) - Credit EESFivePD for the tool - Enjoy - Tool was made to manage asset packs and optimize packs for EESFivePD
 
 1. **Add your files.** Drop a folder with `.ydd` models and `.ytd` textures. You can also drop a PNG or DDS onto a selected drawable. Vanilla-style names such as `jbib_000_u.ydd` are sorted automatically.
 2. **Check the list.** The number on the left is the in-pack drawable number. Drag rows to reorder.
