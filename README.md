@@ -9,6 +9,7 @@ A free GTA V clothing pack tool for FiveM. Find problems in your packs, fix them
 ## Get started
 
 Download `ClothTool-<version>-portable.exe` from [Releases](../../releases/latest) and run it.
+Credit EESFivePD for the tool - Enjoy - Tool was made to manage asset packs and optimize packs for EESFivePD
 
 > The app is not code signed, so Windows may say it protected your PC. If you downloaded it from the Releases page here, choose **More info**, then **Run anyway**.
 
