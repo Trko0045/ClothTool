@@ -1,6 +1,11 @@
 # Changelog
 
 ## 1.4.11
+- **Pack size:** choose 128 (default) or 255 drawables per clothing type in one pack, under **Export** (and in Settings for new projects). 255 needs FiveM with the newer component sync on server and players. Props stay at 128.
+- Fixed: a pack with several full prop types could hold more than 255 props and break its .ymt.
+- Light theme: the 3D views are now a darker grey studio with a clearer floor grid.
+- Fixed: compressing a non-square texture stretched it (4096x2048 became 2048x2048; now 2048x1024). Textures already compressed this way keep the stretched shape: undo, or add the original again.
+- Fixed: with many items in the list, double-click could rename the item above the one you clicked.
 - Fixed: adding female hair could replace male hair, and the other way round. If your Hair list is mixed, use **Settings > Remove ped** and add the ped and hair again.
 
 ## 1.4.10
