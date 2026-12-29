@@ -12,7 +12,7 @@ body:
     attributes:
       label: ClothTool version
       description: Shown next to the name in the top left corner.
-      placeholder: "1.4.0"
+      placeholder: "1.4.9"
     validations:
       required: true
   - type: input
