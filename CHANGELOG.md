@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.4.9
+- **Model only / On ped** switch: see clothing on its own or on a male or female ped, built from your own exported game files.
+- Set the ped up **once**: drop the folder into the window (or pick it in Settings). It is remembered and also used by the texture editor, weight painting and tattoo placement.
+- **Resize**: overall size, width, depth, height and position, with a live preview. Applies to every detail level and the first-person model; Ctrl+Z undoes it. Not for pieces with cloth physics.
+- Fixed: the 3D preview did not refresh after Undo changed a model.
+- Hats, glasses and earrings sit on the ped's head.
+- Fixed: the **Front** and **Back** buttons were swapped.
+- New dark online guide (`docs/index.html`), including how to get the ped files from your own game.
+- The GIFs moved from `media/` to `docs/media/` so the guide can use them.
+- Help page, README and roadmap updated to match.
+
 ## 1.4.8
 - Settings: larger text, autosave on or off, ask before deleting.
 
