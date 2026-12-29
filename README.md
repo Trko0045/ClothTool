@@ -8,7 +8,7 @@ A free GTA V clothing pack tool for FiveM. Find problems in your packs, fix them
 
 ## Get started
 
-Download `ClothTool.html` from [Releases](../../releases/latest) and open it, its made to be portable. <3 Credit EESFivePD. tool was done for inhouse projects and pack managment. 
+Download `ClothTool.html` from [Releases](../../releases/latest) and open it in Chrome or Edge.
 
 1. **Add your files.** Drop a folder with `.ydd` models and `.ytd` textures. You can also drop a PNG or DDS onto a selected drawable. Vanilla-style names such as `jbib_000_u.ydd` are sorted automatically.
 2. **Check the list.** The number on the left is the in-pack drawable number. Drag rows to reorder.
@@ -49,34 +49,11 @@ Use it on one drawable, from Findings, or for every drawable at once on the Opti
 - **Test before you go live.** Try new builds on a test server and keep a backup of your original pack.
 - **The game body is not included.** Use **Load body** with body parts you exported from your own game. **Keep on ped** keeps a piece visible while you work on others.
 - **Cloth physics** can be added from a `.yld` file or removed, but not edited.
-- **Live link:** for Blender, export the OBJ over the same file (the add-on in `blender/` does this on every save). For Photoshop, save a PSD (8-bit RGB, maximise compatibility). Then use **Live link file** on the drawable.
+- **Live link:** for Blender, export the OBJ over the same file (the ClothTool Blender add-on, `clothtool_live.py`, does this on every save). For Photoshop, save a PSD (8-bit RGB, maximise compatibility). Then use **Live link file** on the drawable.
 - **Large packs** are split automatically at 128 drawables per type.
 - **Autosave** keeps your last session in the browser. Use **Save** for a real backup.
 
 **Shortcuts:** `Ctrl+Z` undo, `Ctrl+S` save, `Delete` removes, `Ctrl`/`Shift` + click selects several.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## For developers
-
-```
-node build.mjs     # builds dist/ClothTool.html, no packages needed
-npm ci             # once, for the checks
-npm run check      # formatting, lint and tests
-```
-
-See [BUILDING.md](BUILDING.md) for the Windows app and releases, and [CHANGELOG.md](CHANGELOG.md) for what changed.
 
 ## Credits
 
