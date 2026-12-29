@@ -15,15 +15,11 @@ body:
       placeholder: "1.4.0"
     validations:
       required: true
-  - type: dropdown
-    id: edition
+  - type: input
+    id: windows
     attributes:
-      label: How are you running it?
-      options:
-        - ClothTool.html in Chrome
-        - ClothTool.html in Edge
-        - Windows app
-        - Other
+      label: Windows version
+      placeholder: Windows 11
     validations:
       required: true
   - type: textarea
