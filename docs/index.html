@@ -43,7 +43,7 @@
 <body>
 <header class="wrap">
   <h1>ClothTool</h1>
-  <p>A free GTA V clothing pack tool for FiveM. It works offline and your files are never uploaded. Guide for version 1.4.9.</p>
+  <p>A free GTA V clothing pack tool for FiveM. It works offline and your files are never uploaded. Guide for version 1.4.11.</p>
   <a class="button" href="https://github.com/Trko0045/ClothTool/releases/latest">Download</a>
   <figure><img src="media/clothtool-models.gif" alt="Uniforms, vests and jackets in the 3D preview" loading="lazy"></figure>
 </header>
@@ -85,7 +85,7 @@
   <li>Go to this folder:
     <code class="path">x64v.rpf\models\cdimages\streamedpeds_mp.rpf</code></li>
   <li>Make a folder on your desktop called <code>ped</code>.</li>
-  <li>Extract the folders <code>mp_m_freemode_01</code> and <code>mp_f_freemode_01</code> into it, keeping their names. If you only want the files ClothTool uses, take the ones in the table below and put them in folders with those same names.</li>
+  <li>Extract the folders <code>mp_m_freemode_01</code> and <code>mp_f_freemode_01</code> into it, keeping their names. If you only want the files ClothTool uses, take the ones in the table below, plus the <code>hair_</code> files for hair, and put them in folders with those same names.</li>
 </ol>
 
 <h3>With CodeWalker</h3>
@@ -115,6 +115,7 @@
 <h2 id="preview">4. Preview and resize</h2>
 <ul>
   <li>The ped is male or female to match the selected piece. <b>Keep on ped</b> builds up an outfit.</li>
+  <li>With <b>On ped</b> on, pick a hairstyle from the <b>Hair</b> list. It stays chosen after a restart.</li>
   <li>Hats, glasses and earrings sit on the head. Watches and bracelets are shown on their own.</li>
   <li><b>Resize</b> changes size, width, depth, height and position. Press <b>Apply</b> to keep it, <b>Ctrl+Z</b> to undo.</li>
   <li>Resize changes the model itself and does not reshape it to the body. Test large changes in game. It is off for pieces with cloth physics.</li>
@@ -122,10 +123,18 @@
 </section>
 <section>
 <h2 id="hair">5. Hair under masks and hats</h2>
+<p>Set the hair up once. If your ped folder holds the whole <code>mp_m_freemode_01</code> and <code>mp_f_freemode_01</code> folders, the base game hairstyles are picked up with the ped. <b>Add hair</b> adds more from any folder with <code>hair_###_u.ydd</code> and <code>hair_diff_###_a_uni.ytd</code> files, for example a hair pack.</p>
+<p>Keeping male and female files in their own folders and dropping them in all at once works well:</p>
+<code class="path" style="white-space:pre">ped\
+  mp_m_freemode_01\   (body files)
+    hair\
+  mp_f_freemode_01\   (body files)
+    hair\</code>
 <ul>
   <li><b>Hides hair</b> (on a mask) switches the listed base game hairstyles, 1 to 36 by default, to their flatter version. It does not change new hair from your own pack.</li>
   <li><b>Shrink hair under hat</b> (on a hat) takes 0 to 1: 0 keeps the hair, 1 hides it.</li>
-  <li>The preview does not show either one. Check them in game.</li>
+  <li>The preview shows <b>Hides hair</b> for base game hairstyles. It does not show <b>Shrink hair under hat</b>, so hair can poke through a hat there. Check hats in game.</li>
+  <li>To test: choose a hairstyle in the <b>Hair</b> list, then select your mask or hat.</li>
 </ul>
 </section>
 <section>

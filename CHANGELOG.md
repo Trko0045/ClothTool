@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.4.11
+- Fixed: adding female hair could replace male hair, and the other way round. If your Hair list is mixed, use **Settings > Remove ped** and add the ped and hair again.
+
+## 1.4.10
+- **Hair on the ped:** hairstyles are saved once with the ped. Pick one from the **Hair** list; **Add hair** adds more from any folder.
+- Fixed: hair was covered by flat panels in the preview.
+- Masks with **Hides hair** show the flatter base game hairstyle in the preview.
+- If you set the ped up in 1.4.9, drop the ped folder in again to get the hair.
+
 ## 1.4.9
 - **Model only / On ped** switch: see clothing on its own or on a male or female ped, built from your own exported game files.
 - Set the ped up **once**: drop the folder into the window (or pick it in Settings). It is remembered and also used by the texture editor, weight painting and tattoo placement.

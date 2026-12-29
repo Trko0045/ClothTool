@@ -45,6 +45,8 @@ The game body is not included, so you take it from your own copy of GTA V. You o
 
 The same ped is then used in the preview, the texture editor, weight painting and tattoo placement.
 
+The hairstyles in that folder are saved too. Pick one from the **Hair** list to test hats and masks, or use **Add hair** for more.
+
 ## Features
 
 - **Checks and one-click fixes** for common pack problems
