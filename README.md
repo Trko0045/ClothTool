@@ -2,18 +2,22 @@
 
 A free GTA V clothing pack tool for FiveM. Find problems in your packs, fix them and build a ready-to-use resource.
 
-**No install, no account, no limits. Works offline and nothing is uploaded.**
+**Portable Windows app. No install, no account, no limits. Works offline and nothing is uploaded.**
 
 ![Uniforms, vests and jackets shown in ClothTool's 3D preview](media/clothtool-models.gif)
 
 ## Get started
 
-Download `ClothTool.exe` from [Releases](../../releases/latest) - Credit EESFivePD for the tool - Enjoy - Tool was made to manage asset packs and optimize packs for EESFivePD
+Download `ClothTool-<version>-portable.exe` from [Releases](../../releases/latest) and run it.
+
+> The app is not code signed, so Windows may say it protected your PC. If you downloaded it from the Releases page here, choose **More info**, then **Run anyway**.
 
 1. **Add your files.** Drop a folder with `.ydd` models and `.ytd` textures. You can also drop a PNG or DDS onto a selected drawable. Vanilla-style names such as `jbib_000_u.ydd` are sorted automatically.
 2. **Check the list.** The number on the left is the in-pack drawable number. Drag rows to reorder.
 3. **Open Findings** and use **Fix all safe**.
 4. **Build .zip**, unzip it into your server's `resources` folder and add `ensure yourname` to `server.cfg`.
+
+When a new version is out, the app tells you and can open the download page.
 
 <img width="1410" height="879" alt="ClothTool screenshot" src="https://github.com/user-attachments/assets/81659aa4-b5d9-4731-b4f8-0d0081ac874e" />
 
@@ -51,7 +55,7 @@ Use it on one drawable, from Findings, or for every drawable at once on the Opti
 - **Cloth physics** can be added from a `.yld` file or removed, but not edited.
 - **Live link:** for Blender, export the OBJ over the same file (the ClothTool Blender add-on, `clothtool_live.py`, does this on every save). For Photoshop, save a PSD (8-bit RGB, maximise compatibility). Then use **Live link file** on the drawable.
 - **Large packs** are split automatically at 128 drawables per type.
-- **Autosave** keeps your last session in the browser. Use **Save** for a real backup.
+- **Autosave** keeps your last session on this PC. Use **Save** for a real backup.
 
 **Shortcuts:** `Ctrl+Z` undo, `Ctrl+S` save, `Delete` removes, `Ctrl`/`Shift` + click selects several.
 
