@@ -1,0 +1,70 @@
+name: Bug report
+description: Something is broken or gives the wrong result
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Issues are public: do not post server IPs, passwords, licence keys or files you are not allowed to share.
+  - type: input
+    id: version
+    attributes:
+      label: ClothTool version
+      description: Shown next to the name in the top left corner.
+      placeholder: "1.4.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: edition
+    attributes:
+      label: How are you running it?
+      options:
+        - ClothTool.html in Chrome
+        - ClothTool.html in Edge
+        - Windows app
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What went wrong?
+      description: What happened, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen
+      placeholder: |
+        1. Add files ...
+        2. Click ...
+        3. See the error
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Exact error message
+      description: Copy the text from the tool, including anything in brackets.
+      render: text
+  - type: input
+    id: files
+    attributes:
+      label: Which files?
+      placeholder: mp_m_freemode_01_mypack^jbib_000_u.ydd
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Screenshots or an example file
+      description: Drag them in here. Put game files in a .zip first. Only share files you are allowed to share.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: I am using the latest release
+          required: true
+        - label: I searched the existing issues
+          required: true
